@@ -1,0 +1,43 @@
+version: '3.8'
+
+services:
+  redis:
+    image: redis/redis-stack:latest
+    container_name: agentic-rag-redis
+    ports:
+      - "6379:6379"
+      - "8001:8001"  # RedisInsight
+    volumes:
+      - redis-data:/data
+    environment:
+      - REDIS_ARGS=--appendonly yes
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    networks:
+      - agentic-rag-network
+
+  mcp-server:
+    image: redis/redis-mcp-server:latest
+    container_name: agentic-rag-mcp
+    ports:
+      - "8080:8080"
+    environment:
+      - REDIS_URL=redis://redis:6379
+      - MCP_PORT=8080
+    depends_on:
+      redis:
+        condition: service_healthy
+    networks:
+      - agentic-rag-network
+    restart: unless-stopped
+
+volumes:
+  redis-data:
+    driver: local
+
+networks:
+  agentic-rag-network:
+    driver: bridge
