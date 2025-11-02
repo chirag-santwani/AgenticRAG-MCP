@@ -1,0 +1,51 @@
+{
+  "ticker": "WMT",
+  "timestamp": "2025-10-25T19:37:03.745736",
+  "total_chunks": 38,
+  "total_propositions": 274,
+  "total_tokens": 4683,
+  "chunks_by_filing_type": {
+    "10-K": 38
+  },
+  "chunks_by_section": {
+    "business": 2,
+    "risk_factors": 2,
+    "unresolved_staff_comments": 2,
+    "properties": 2,
+    "legal_proceedings": 1,
+    "mine_safety": 2,
+    "changes_in_accounting": 2,
+    "controls_and_procedures": 2,
+    "directors_and_officers": 2,
+    "certain_relationships": 3,
+    "principal_accountant": 3,
+    "material_events": 13,
+    "management_discussion": 1,
+    "financial_statements": 1
+  },
+  "enrichment_stats": {
+    "chunks_with_financial_data": 0,
+    "chunks_with_temporal_data": 4,
+    "forward_looking_chunks": 19
+  },
+  "chunks_by_type": {
+    "business_description": 2,
+    "risk_factor": 11,
+    "quantitative_narrative": 13,
+    "forward_looking_statement": 10,
+    "management_discussion": 1,
+    "financial_statement": 1
+  },
+  "top_semantic_tags": {
+    "market_conditions": 22,
+    "risks": 20,
+    "regulation": 11,
+    "supply_chain": 10,
+    "growth": 9,
+    "manufacturing": 7,
+    "expenses": 5,
+    "revenue": 4,
+    "sustainability": 4,
+    "decline": 2
+  }
+}

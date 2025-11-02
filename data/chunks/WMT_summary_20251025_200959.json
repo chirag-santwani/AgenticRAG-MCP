@@ -1,0 +1,34 @@
+{
+  "ticker": "WMT",
+  "timestamp": "2025-10-25T20:09:59.155287",
+  "total_chunks": 25,
+  "total_propositions": 234,
+  "total_tokens": 5916,
+  "chunks_by_filing_type": {
+    "8-K": 25
+  },
+  "chunks_by_section": {
+    "results_of_operations": 4,
+    "material_events": 12,
+    "full_document": 9
+  },
+  "enrichment_stats": {
+    "chunks_with_financial_data": 11,
+    "chunks_with_temporal_data": 19,
+    "forward_looking_chunks": 12
+  },
+  "chunks_by_type": {
+    "forward_looking_statement": 12,
+    "quantitative_narrative": 10,
+    "financial_data": 2,
+    "qualitative_narrative": 1
+  },
+  "top_semantic_tags": {
+    "market_conditions": 3,
+    "risks": 3,
+    "revenue": 2,
+    "growth": 2,
+    "regulation": 1,
+    "decline": 1
+  }
+}

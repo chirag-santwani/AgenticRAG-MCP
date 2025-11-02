@@ -1,0 +1,31 @@
+{
+  "ticker": "AAPL",
+  "timestamp": "2025-10-25T19:45:30.216800",
+  "total_chunks": 12,
+  "total_propositions": 96,
+  "total_tokens": 2095,
+  "chunks_by_filing_type": {
+    "8-K": 12
+  },
+  "chunks_by_section": {
+    "material_events": 3,
+    "results_of_operations": 3,
+    "full_document": 6
+  },
+  "enrichment_stats": {
+    "chunks_with_financial_data": 5,
+    "chunks_with_temporal_data": 9,
+    "forward_looking_chunks": 9
+  },
+  "chunks_by_type": {
+    "forward_looking_statement": 9,
+    "quantitative_narrative": 2,
+    "financial_data": 1
+  },
+  "top_semantic_tags": {
+    "risks": 5,
+    "market_conditions": 4,
+    "growth": 2,
+    "regulation": 1
+  }
+}

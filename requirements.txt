@@ -2,27 +2,34 @@
 python-dotenv==1.0.0
 
 # Web Framework
-fastapi==0.109.0
-uvicorn[standard]==0.27.0
-streamlit==1.31.0
+fastapi==0.104.1
+uvicorn==0.24.0
+streamlit==1.28.0
 
 # LLM & AI
-langchain==0.1.5
+langchain==0.1.0
 langchain-openai==0.0.5
-openai==1.10.0
+openai==2.6.1
+openai-agents==0.4.1
 
 # Vector DB & Redis
-redis==5.0.1
-redis-om==0.2.1
+redis>=7.0.0
+
+# MCP Protocol
+mcp>=1.19.0
+redis-mcp-server>=0.3.4
 
 # Data Processing
 pandas==2.2.0
-numpy==1.26.3
+numpy>=1.26.3,<2.0.0
+plotly==5.18.0
 
 # SEC Data
-sec-edgar-downloader==5.0.2
-beautifulsoup4==4.12.3
-lxml==5.1.0
+sec-edgar-downloader==5.0.0
+beautifulsoup4==4.12.0
+lxml==5.0.0
+html2text==2020.1.16
+tabulate==0.9.0
 
 # HTTP & Utilities
 httpx==0.26.0
@@ -34,9 +41,9 @@ tiktoken==0.5.2
 pypdf==4.0.1
 
 # Testing
-pytest==8.0.0
+pytest==7.4.4
 pytest-asyncio==0.23.4
 
 # Type hints
-pydantic==2.6.0
+pydantic==2.5.0
 pydantic-settings==2.1.0

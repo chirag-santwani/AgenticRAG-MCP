@@ -1,0 +1,86 @@
+{
+  "text": "Tesla, Inc. reported total revenue of $96.8 billion for fiscal year 2023, representing a 19% increase from fiscal year 2022. Automotive revenue was $82.4 billion. The company expects continued growth in 2024 driven by new product launches and expansion of manufacturing capacity. However, the company faces risks related to supply chain disruptions and increasing competition in the electric vehicle market.",
+  "propositions": [
+    "Tesla, Inc. reported total revenue of $96.8 billion for fiscal year 2023.",
+    "Total revenue represents a 19% increase from fiscal year 2022.",
+    "Automotive revenue was $82.4 billion.",
+    "The company expects continued growth in 2024.",
+    "Growth will be driven by new product launches and manufacturing expansion.",
+    "The company faces risks related to supply chain disruptions.",
+    "Competition in the electric vehicle market is increasing."
+  ],
+  "metadata": {
+    "ticker": "TSLA",
+    "filing_type": "10-K",
+    "section": "management_discussion",
+    "file_name": "10k-2023.html"
+  },
+  "token_count": 95,
+  "proposition_count": 7,
+  "enriched_metadata": {
+    "financial_entities": [
+      {
+        "value": "$96.8 billion",
+        "entity_type": "monetary",
+        "normalized_value": 96800000000.0,
+        "currency": "USD",
+        "context": "nc. reported total revenue of $96.8 billion for fiscal year 2023, represe"
+      },
+      {
+        "value": "$82.4 billion",
+        "entity_type": "monetary",
+        "normalized_value": 82400000000.0,
+        "currency": "USD",
+        "context": "2022. Automotive revenue was $82.4 billion. The company expects continue"
+      },
+      {
+        "value": "19%",
+        "entity_type": "percentage",
+        "normalized_value": 19.0,
+        "currency": null,
+        "context": "cal year 2023, representing a 19% increase from fiscal year 202"
+      }
+    ],
+    "temporal_entities": [
+      {
+        "text": "fiscal year 2023",
+        "entity_type": "fiscal_year",
+        "year": 2023,
+        "quarter": null,
+        "normalized": "FY2023"
+      },
+      {
+        "text": "fiscal year 2022",
+        "entity_type": "fiscal_year",
+        "year": 2022,
+        "quarter": null,
+        "normalized": "FY2022"
+      }
+    ],
+    "companies_mentioned": [],
+    "chunk_type": "management_discussion",
+    "semantic_tags": [
+      "competition",
+      "growth",
+      "manufacturing",
+      "market_conditions",
+      "revenue",
+      "risks",
+      "supply_chain"
+    ],
+    "financial_metrics": [
+      "total revenue"
+    ],
+    "is_forward_looking": true,
+    "risk_score": 0.16666666666666666,
+    "section_path": "10-K > Management Discussion",
+    "has_numerical_data": true,
+    "has_temporal_data": true,
+    "entity_count": {
+      "monetary": 2,
+      "percentage": 1,
+      "dates": 2
+    }
+  },
+  "search_text": "Section: 10-K > Management Discussion | Company: TSLA | Period: FY2023, FY2022 | Financial values: $96.8 billion, $82.4 billion | Tesla, Inc. reported total revenue of $96.8 billion for fiscal year 2023, representing a 19% increase from fiscal year 2022. Automotive revenue was $82.4 billion. The company expects continued growth in 2024 driven by new product launches and expansion of manufacturing capacity. However, the company faces risks related to supply chain disruptions and increasing competition in the electric vehicle market."
+}

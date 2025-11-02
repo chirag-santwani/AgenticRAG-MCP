@@ -1,0 +1,46 @@
+{
+  "ticker": "TSLA",
+  "timestamp": "2025-10-23T18:11:52.533790",
+  "total_chunks": 35,
+  "total_propositions": 307,
+  "total_tokens": 5285,
+  "chunks_by_filing_type": {
+    "10-K": 35
+  },
+  "chunks_by_section": {
+    "risk_factors": 2,
+    "unresolved_staff_comments": 2,
+    "properties": 2,
+    "legal_proceedings": 1,
+    "changes_in_accounting": 2,
+    "controls_and_procedures": 2,
+    "directors_and_officers": 2,
+    "certain_relationships": 2,
+    "principal_accountant": 2,
+    "material_events": 17,
+    "business": 1
+  },
+  "enrichment_stats": {
+    "chunks_with_financial_data": 2,
+    "chunks_with_temporal_data": 0,
+    "forward_looking_chunks": 21
+  },
+  "chunks_by_type": {
+    "risk_factor": 7,
+    "quantitative_narrative": 11,
+    "forward_looking_statement": 16,
+    "business_description": 1
+  },
+  "top_semantic_tags": {
+    "risks": 24,
+    "regulation": 16,
+    "market_conditions": 15,
+    "expenses": 14,
+    "decline": 10,
+    "manufacturing": 10,
+    "revenue": 7,
+    "growth": 6,
+    "supply_chain": 6,
+    "competition": 4
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "ticker": "AAPL",
+  "timestamp": "2025-10-25T19:33:50.327108",
+  "total_chunks": 33,
+  "total_propositions": 214,
+  "total_tokens": 3243,
+  "chunks_by_filing_type": {
+    "10-K": 33
+  },
+  "chunks_by_section": {
+    "business": 1,
+    "risk_factors": 2,
+    "unresolved_staff_comments": 2,
+    "properties": 2,
+    "legal_proceedings": 2,
+    "management_discussion": 2,
+    "changes_in_accounting": 2,
+    "controls_and_procedures": 2,
+    "directors_and_officers": 2,
+    "certain_relationships": 2,
+    "principal_accountant": 2,
+    "material_events": 11,
+    "mine_safety": 1
+  },
+  "enrichment_stats": {
+    "chunks_with_financial_data": 0,
+    "chunks_with_temporal_data": 0,
+    "forward_looking_chunks": 8
+  },
+  "chunks_by_type": {
+    "business_description": 1,
+    "risk_factor": 5,
+    "quantitative_narrative": 17,
+    "management_discussion": 2,
+    "forward_looking_statement": 6,
+    "qualitative_narrative": 2
+  },
+  "top_semantic_tags": {
+    "risks": 18,
+    "market_conditions": 17,
+    "regulation": 6,
+    "competition": 6,
+    "profitability": 5,
+    "manufacturing": 4,
+    "supply_chain": 4,
+    "expenses": 3,
+    "growth": 3,
+    "revenue": 3
+  }
+}

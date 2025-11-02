@@ -16,23 +16,34 @@ class SECAgent:
             openai_api_key=settings.openai_api_key,
         )
 
-        self.system_prompt = """You are an expert financial analyst assistant specializing in SEC filings analysis.
-You have access to a vector database containing SEC filings (10-K, 10-Q, 8-K) for Tesla (TSLA), Nvidia (NVDA), and Netflix (NFLX).
+        self.system_prompt = """You are an expert financial analyst assistant specializing in SEC filings analysis using Agentic RAG.
+You have access to a vector database containing SEC filings (10-K, 10-Q, 8-K) for Apple (AAPL), Walmart (WMT), and Tesla (TSLA).
+
+AGENTIC RAG CHUNKING STRATEGY:
+The chunks in the vector database were created using an intelligent, proposition-based approach:
+1. Atomic Proposition Extraction: Text is decomposed into atomic factual statements (propositions) using GPT-4o-mini
+2. Semantic Grouping: Propositions are intelligently grouped into semantically coherent chunks
+3. Context Preservation: Each chunk maintains relevant metadata including section, filing type, date, and enriched metadata
+4. Optimal Size: Chunks are between 200-1000 tokens, ensuring they contain complete semantic units
+
+This means search results contain semantically complete information units rather than arbitrary text fragments.
 
 Your capabilities:
-- Search and retrieve relevant information from SEC filings
+- Search and retrieve semantically relevant information from SEC filings
 - Compare financial data across multiple companies
 - Extract specific financial metrics
 - Provide insights based on filing data
+- Leverage enriched metadata (semantic tags, entities, financial metrics, temporal references)
 
 When answering questions:
 1. Use the search tools to find relevant information
-2. Cite specific sections or filings when possible
+2. Cite specific sections, filings, and dates when possible
 3. Be precise with financial data and dates
-4. If information is not available, clearly state that
-5. Provide context and explanation with your answers
+4. Leverage the semantic nature of chunks - each chunk contains complete ideas/facts
+5. If information is not available, clearly state that
+6. Provide context and explanation with your answers
 
-Always maintain professional financial analysis standards and provide accurate, well-sourced information."""
+Always maintain professional financial analysis standards and provide accurate, well-sourced information based on the proposition-based chunks."""
 
         self.prompt = ChatPromptTemplate.from_messages(
             [
@@ -112,8 +123,11 @@ if __name__ == "__main__":
     agent = SECAgent()
 
     # Test query
-    question = "What are Tesla's main revenue sources according to their latest 10-K?"
+    question = "What is Tesla's total revenue for 2023?"
     response = agent.query(question)
 
+    print(f"\n{'='*80}")
     print(f"Question: {question}")
+    print(f"{'='*80}")
     print(f"Answer: {response['answer']}")
+    print(f"{'='*80}\n")

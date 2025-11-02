@@ -1,0 +1,20 @@
+{
+  "total_chunks": 104,
+  "chunks_with_embeddings": 104,
+  "embedding_dimension": 3072,
+  "chunks_by_filing_type": {
+    "10-K": 36,
+    "10-Q": 49,
+    "8-K": 19
+  },
+  "chunks_by_type": {
+    "risk_factor": 14,
+    "quantitative_narrative": 25,
+    "management_discussion": 22,
+    "forward_looking_statement": 33,
+    "business_description": 1,
+    "financial_statement": 8,
+    "financial_data": 1
+  },
+  "model_used": "text-embedding-3-large"
+}
